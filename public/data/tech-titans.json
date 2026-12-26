@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-12-26T15:43:35.271Z",
+  "generatedAt": "2026-12-26T16:09:24.052Z",
   "source": "telegram-webhook",
   "titans": [
+    {
+      "name": "Dana",
+      "title": "Insta",
+      "score": 1130,
+      "streak": "1 wins",
+      "tone": "pink",
+      "image": "/assets/tech-titans/dana.jpg",
+      "badge": "01"
+    },
     {
       "name": "Yara",
       "title": "Insta",
@@ -9,7 +18,7 @@
       "streak": "1 wins",
       "tone": "pink",
       "image": "/assets/tech-titans/yara.jpg",
-      "badge": "01"
+      "badge": "02"
     },
     {
       "name": "I’tidal",
@@ -18,7 +27,7 @@
       "streak": "1 wins",
       "tone": "pink",
       "image": "/assets/tech-titans/itidal.jpg",
-      "badge": "02"
+      "badge": "03"
     },
     {
       "name": "Razan",
@@ -27,15 +36,6 @@
       "streak": "1 wins",
       "tone": "pink",
       "image": "/assets/tech-titans/razan.jpg",
-      "badge": "03"
-    },
-    {
-      "name": "Dana",
-      "title": "Insta",
-      "score": 1126,
-      "streak": "1 wins",
-      "tone": "pink",
-      "image": "/assets/tech-titans/dana.jpg",
       "badge": "04"
     },
     {
