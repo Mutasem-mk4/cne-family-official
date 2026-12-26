@@ -1,7 +1,16 @@
 {
-  "generatedAt": "2026-11-15T06:42:22.864Z",
+  "generatedAt": "2026-12-26T15:43:31.626Z",
   "source": "telegram-webhook",
   "titans": [
+    {
+      "name": "I’tidal",
+      "title": "Media",
+      "score": 1128,
+      "streak": "1 wins",
+      "tone": "pink",
+      "image": "/assets/tech-titans/itidal.jpg",
+      "badge": "01"
+    },
     {
       "name": "Razan",
       "title": "Core",
@@ -9,7 +18,7 @@
       "streak": "1 wins",
       "tone": "pink",
       "image": "/assets/tech-titans/razan.jpg",
-      "badge": "01"
+      "badge": "02"
     },
     {
       "name": "Dana",
@@ -18,7 +27,7 @@
       "streak": "1 wins",
       "tone": "pink",
       "image": "/assets/tech-titans/dana.jpg",
-      "badge": "02"
+      "badge": "03"
     },
     {
       "name": "Hashim",
@@ -27,7 +36,7 @@
       "streak": "1 wins",
       "tone": "blue",
       "image": "/assets/tech-titans/hashim.jpg",
-      "badge": "03"
+      "badge": "04"
     },
     {
       "name": "Raafat",
@@ -36,15 +45,6 @@
       "streak": "1 wins",
       "tone": "blue",
       "image": "/assets/tech-titans/raafat.jpg",
-      "badge": "04"
-    },
-    {
-      "name": "Yousif",
-      "title": "Media",
-      "score": 1123,
-      "streak": "1 wins",
-      "tone": "blue",
-      "image": "/assets/tech-titans/yousif.jpg",
       "badge": "05"
     }
   ]
